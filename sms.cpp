@@ -61,7 +61,6 @@ char final_grade(){
 
 
 
-
 int main(){
     student_details();
     cout << avg() << '\n';
